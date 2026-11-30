@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SchemeSaathi</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5EBDD;--card:#FFFAF2;--ink:#3B2F2A;--saf:#E8821E;--grn:#1F7A4D;--navy:#123C7C;--line:#DCCBB4;--r:4px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;line-height:1.25;margin:.2em 0 .5em}
+.strip{height:6px;background:linear-gradient(90deg,var(--saf) 33%,#fff 33% 66%,var(--grn) 66%)}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header .brand{font:600 20px "Noto Serif",serif;color:var(--navy);text-decoration:none;display:flex;gap:8px;align-items:center}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}nav a{color:var(--ink);padding:6px 10px;border-radius:var(--r);text-decoration:none}nav a[aria-current=page]{background:var(--navy);color:#fff}
+main{max-width:960px;margin:0 auto;padding:20px 16px 40px;position:relative;min-height:60vh}
+footer{border-top:1px solid var(--line);padding:16px;text-align:center;font-size:14px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:0 0 12px;border-left:4px solid var(--accent,var(--navy))}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:var(--r);padding:10px 16px;font:600 16px inherit;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:var(--card);color:var(--navy);border:1px solid var(--navy)}.btn.warn{background:#8a2c1b}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tile{display:block;text-decoration:none;color:var(--ink);padding:14px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--r)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-flex;gap:6px;align-items:center;font-weight:600;font-size:14px;padding:2px 8px;border:1px solid currentColor;border-radius:var(--r)}
+.s-Likely{color:var(--grn)}.s-Not{color:#8a2c1b}.s-Need{color:#8a5200}
+input,select{font:inherit;padding:9px;border:1px solid #8c7a6b;border-radius:var(--r);background:#fff;color:var(--ink)}
+label{display:block;font-weight:600;margin:8px 0 2px}
+.layout{display:grid;gap:16px}@media(min-width:800px){.layout{grid-template-columns:1fr 280px}}
+.chat{min-height:180px}.mode{font-size:14px;color:var(--navy);font-weight:600}
+.progress{height:10px;background:#e6d7c0;border-radius:5px;overflow:hidden}.progress i{display:block;height:100%;background:var(--grn)}
+.note{font-size:14px;border:1px dashed #8a5200;padding:8px;border-radius:var(--r);background:#fff3e0}
+.wm{position:absolute;right:-40px;top:0;width:320px;opacity:.07;pointer-events:none}
+#drawerBtn{display:none}@media(max-width:799px){#drawerBtn{display:inline-block}#side{display:none}#side.open{display:block}}
+@media print{header,footer,.strip,.noprint{display:none}body{background:#fff}}
+</style></head><body>
+<div class="strip"></div>
+<header><a class="brand" href="#/"><span id="logo"></span>SchemeSaathi</a>
+<nav aria-label="Main"><a href="#/">Home</a><a href="#/assistant">Assistant</a><a href="#/results">Results</a><a href="#/checklist">My checklist</a><a href="#/privacy">Privacy</a><a href="#/admin">Admin</a></nav></header>
+<main id="app" tabindex="-1"></main>
+<footer>Independent hackathon project. Not an official government website.</footer>
+<script src="/static/app.js"></script></body></html>
